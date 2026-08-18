@@ -1,3 +1,5 @@
+
+
 # 📱 Mobile ERP - Manufacturing Management System
 
 A comprehensive **Mobile Enterprise Resource Planning (ERP)** system designed for manufacturing businesses. Built with modern web technologies and deployed on Vercel for free hosting.
@@ -98,7 +100,7 @@ mobile-erp/
 │   ├── screenLoader.js    # Dynamic screen loading system
 │   ├── modals.js          # Modal forms and interactions (25+ forms)
 │   └── details.js         # Detail view handlers
-├── screens/               # Modular screen components (9 screens)
+├── screens/               # Modular screen components (10 screens)
 │   ├── dashboard.html     # Main dashboard with KPIs
 │   ├── sales.html         # Sales pipeline & invoicing
 │   ├── inventory.html     # Stock management & receipts
